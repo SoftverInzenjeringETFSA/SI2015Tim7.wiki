@@ -1,12 +1,12 @@
-Tema: Vozni park  
+**Tema:** Vozni park  
   
 
-Članovi tima:  
+**Članovi tima:  **
   
 
-Kanlić Aida  
-Mehmedović Dino  
-Karasoftić Irma  
-Minela Mustafi  
-Mujezinović Ajdin  
-Nogo Armin
++Kanlić Aida  
++Mehmedović Dino  
++Karasoftić Irma  
++Minela Mustafi  
++Mujezinović Ajdin  
++Nogo Armin
