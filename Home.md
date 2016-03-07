@@ -1,1 +1,12 @@
-Welcome to the SI2015Tim7 wiki!
+**Tema:** Vozni park  
+  
+
+**Članovi tima:**  
+  
+
++ Kanlić Aida  
++ Mehmedović Dino  
++ Karasoftić Irma  
++ Minela Mustafi  
++ Mujezinović Ajdin  
++ Nogo Armin
