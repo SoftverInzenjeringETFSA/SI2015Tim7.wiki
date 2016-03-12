@@ -14,3 +14,5 @@
 ***
                                                                   
 Projektni zadatak 1: [Zapisnik sa intervjua](https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Zapisnik%20sa%20intervjua.pdf)
+[Ponuda softverskog rješenja za vozni park]
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Ponuda.pdf)
