@@ -19,8 +19,11 @@ Projektni zadatak 1: [Zapisnik sa intervjua](https://github.com/SoftverInzenjeri
 [Ponuda softverskog rješenja za vozni park]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Dokumentacija/Ponuda.pdf)
 
-[Software Requirements specification - SRS]
+[Software Requirements Specification - SRS]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Dokumentacija/SRS-CodeDoc.pdf)
 
-[Software Requirements specification - SRS (v2)]
+[Software Requirements Specification - SRS (v2)]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Dokumentacija/SRS-CodeDoc%20(v2).pdf)
+
+[User Interface Specification - UIS]
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Dokumentacija/UIS-CodeDoc.pdf)
