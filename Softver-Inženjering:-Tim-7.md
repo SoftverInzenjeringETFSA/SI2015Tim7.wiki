@@ -14,16 +14,16 @@
 
 ***
                                                                   
-Projektni zadatak 1: [Zapisnik sa intervjua](https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Dokumentacija/Zapisnik%20sa%20intervjua.pdf)   
+1. [Zapisnik sa intervjua](https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Dokumentacija/Zapisnik%20sa%20intervjua.pdf)   
 
-[Ponuda softverskog rješenja za vozni park]
+2. [Ponuda softverskog rješenja za vozni park]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Dokumentacija/Ponuda.pdf)
 
-[Software Requirements Specification - SRS]
-(https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Dokumentacija/SRS-CodeDoc.pdf)
-
-[Software Requirements Specification - SRS (v2)]
+3. [Software Requirements Specification - SRS (v2)]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Dokumentacija/SRS-CodeDoc%20(v2).pdf)
 
-[User Interface Specification - UIS]
+4. [User Interface Specification - UIS]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Dokumentacija/UIS-CodeDoc.pdf)
+
+5. [Uputstvo za uspostavu radnog okruzenja]
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Dokumentacija/Uputstvo-za-uspostavu-radnog-okruzenja.pdf)
