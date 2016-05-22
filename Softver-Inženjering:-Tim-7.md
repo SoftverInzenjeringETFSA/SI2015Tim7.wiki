@@ -28,5 +28,5 @@
 5. [Uputstvo za uspostavu radnog okruzenja]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/Dokumentacija/Uputstvo-za-uspostavu-radnog-okruzenja.pdf)
 
-6. [Upustvo instalaciju aplikacije]
+6. [Upustvo za instalaciju aplikacije]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim7/blob/master/executable/Uputstvo-za-instalaciju-aplikacije.pdf)
